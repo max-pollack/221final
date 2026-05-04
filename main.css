@@ -1,0 +1,70 @@
+.body {
+	margin: 0px;
+
+}
+
+.piece {
+	max-width: 1200px;
+	margin-top: 0px;
+	margin-bottom: 0px;
+	margin-right: auto;
+	margin-left: auto;
+	padding-left: 10px;
+	padding-right: 10px;
+}
+
+.header {
+	margin-top: 20px;
+}
+
+h1 {
+	font-size: 38px;
+	font-weight: heavy;
+	font-family: "Charis SIL";
+}
+
+.subheader {
+	font-size: 22px;
+	max-width: 800px;
+	font-family: "Charis SIL";
+	font-weight: bolder;
+}
+
+.date {
+	font-size: 15px;
+	margin-top: 0px;
+	color: #545454;
+	font-family: "Arial";
+}
+
+.byline {
+	font-size: 18px;
+	margin-bottom: 3px;
+	font-family: "IBM Plex Serif";
+}
+
+.caption {
+	font-size: 14px;
+	font-family: "Times New Roman";
+	margin-top: 0px;
+	line-height: 16px;
+	color: #545454;
+}
+
+.story {
+	font-family: "IBM Plex Serif";
+	font-size: 20px;
+	line-height: 28px;
+	max-width: 700px;
+}
+
+.photo {
+	width: 100%;
+	border-style: ridge;
+	border-color: #545454;
+	border-width: 1px;
+}
+
+.visual {
+	max-width: 700px;
+}
